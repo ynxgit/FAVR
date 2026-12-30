@@ -52,19 +52,29 @@ Mods marked **(CS)** only change what you see on your screen. Other players do n
 - **Timer Freeze (Host)** - tries to pause the match clock. The server must allow it.
 - **Bigger Lobby (Host)** - raises the room player limit on your lobby screen.
 
-## Install
+## Install (no PC needed)
 
-1. Copy `patched/americanFootball_mod.apk` to your headset, or install it with ADB:
+You do not need a computer. Do all steps on your headset.
 
-   ```bash
-   adb install -r patched/americanFootball_mod.apk
-   ```
+1. Open your **Library**.
+2. Find **American Football VR** and tap **Uninstall**.
+3. Open the **Browser** on your headset.
+4. Go to the **Releases** page on this GitHub page and download the APK file.
+5. Open the **Files** app on your headset.
+6. Find the APK you downloaded and tap it.
+7. The headset may ask if you want to restore the app. Tap **Cancel**.
+8. Wait for the install to finish. Then tap **Done**.
+9. Go back to your **Library**. The game is there again.
 
-2. If the install fails, uninstall the store version of the game first. Then install this APK.
-3. Start the game and open the **YNX MENU** panel.
+### Every time you start the game
 
-## Build
+A prompt opens when you start the game. Tap **Open app**. Do not tap **Cancel** or **Restore app**.
 
+The game then starts with the **YNX MENU** panel.
+
+> If you tap **Cancel** or **Restore app** by mistake, the game will not start with the mod. Start the game again and tap **Open app**.
+
+## Build (for developers)
 The build script uses local tools. Edit the paths at the top of `work/build_mod.sh` to match your computer.
 
 You need:
