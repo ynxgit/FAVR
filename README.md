@@ -83,4 +83,3 @@ The game then starts with the **YNX MENU** panel.
 
 - The host mods need the server to allow them. They may not work in every room.
 - Some features are not yet tested on a headset. Test each mod before you use it in a real game.
-- Update logs are in `update_log.txt`, `update_log_v2.txt`, `update_log_v3.txt`, `update_log_v4.txt`, `update_log_v5.txt`, and `update_log_v6.txt`.
