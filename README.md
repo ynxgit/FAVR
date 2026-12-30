@@ -74,31 +74,6 @@ The game then starts with the **YNX MENU** panel.
 
 > If you tap **Cancel** or **Restore app** by mistake, the game will not start with the mod. Start the game again and tap **Open app**.
 
-## Build (for developers)
-The build script uses local tools. Edit the paths at the top of `work/build_mod.sh` to match your computer.
-
-You need:
-- `apktool.jar`
-- Android NDK r27c (`aarch64-linux-android24-clang`)
-- Android build-tools 16
-- Java
-- Python
-
-The base files are:
-- `americanFootball.apk` - the original APK. Do not edit it.
-- `decompiled/apktool/` - the decompiled game.
-- `work/modmenu.c` - the mod source code.
-- `work/patch.py` - static unlock patches.
-- `work/build_mod.sh` - the build script.
-
-Run the build:
-
-```bash
-bash work/build_mod.sh
-```
-
-The script makes a new APK at `patched/americanFootball_mod.apk`. It prints `BUILD_OK` when the build works.
-
 ## Notes
 
 - The host mods need the server to allow them. They may not work in every room.
