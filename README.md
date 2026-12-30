@@ -1,8 +1,8 @@
 # YNX MENU
 
-An in-game mod menu for **American Football VR 0.0.28** (`com.CrystalApps.AmericanFootball`), built for Meta Quest 2.
+An in-game mod menu for **American Football VR 0.0.29** (`com.CrystalApps.AmericanFootballVR`), built for Meta Quest 2.
 
-The mod adds an in-game panel called **YNX MENU**. It has 7 categories and 27 mods. It also unlocks all shop items and rooms.
+The mod adds an in-game panel called **YNX MENU**. It has 7 categories and 32 mods. It also unlocks all shop items and rooms.
 
 > [!WARNING]
 > This is a modified APK. Use it only for private games with friends. Do not use it to break the game's rules or to harm other players. Use it at your own risk.
@@ -33,6 +33,7 @@ Mods marked **(CS)** only change what you see on your screen. Other players do n
 - **No Fumble** - you do not fumble the ball.
 - **Ghost Walk** - walk through other players.
 - **Spam Hit All** - hits and stumbles every other player once per second until you turn it off.
+- **No Ball Snatch** - when you hold the ball, other players cannot take it from your hands. Turn it off to let players snatch again. This works best when you are the host. If another player hosts, your game tries to keep the ball in your hand, but it may look different to other players.
 
 ### Online
 - **Anti-Kick** - blocks the room owner from kicking you.
@@ -42,9 +43,13 @@ Mods marked **(CS)** only change what you see on your screen. Other players do n
 ### Practice
 - **Fast Ball Dispenser** - the ball dispenser gives balls faster.
 - **Fast Ball Thrower** - the automatic thrower throws balls faster.
+- **Bigger Practice Targets (CS)** - makes practice targets bigger on your screen. New targets come in bigger after you turn it on.
 
 ### Visual
 - **Spoof Score 99999 (CS)** - both scoreboard numbers show 99999 on your screen. Turn it off to see the real score again.
+- **Hide Wrist UI (CS)** - hides the stamina meter on your wrist.
+- **No Tackle Flash (CS)** - stops the screen flash when you get tackled.
+- **No Screen Shake (CS)** - stops the camera shake when you get tackled.
 
 ### Host
 - **Force Host** - changes your ID to the room owner ID, so you can kick players. Turn it on before you join a room. If you are already in the room, leave and join again.
@@ -78,4 +83,4 @@ The game then starts with the **YNX MENU** panel.
 
 - The host mods need the server to allow them. They may not work in every room.
 - Some features are not yet tested on a headset. Test each mod before you use it in a real game.
-- Update logs are in `update_log.txt`, `update_log_v2.txt`, `update_log_v3.txt`, and `update_log_v4.txt`.
+- Update logs are in `update_log.txt`, `update_log_v2.txt`, `update_log_v3.txt`, `update_log_v4.txt`, `update_log_v5.txt`, and `update_log_v6.txt`.
